@@ -1,0 +1,25 @@
+{
+  "name": "playwrite_fraework",
+  "version": "1.0.0",
+  "description": "Creating Playwrite with Typescript framework",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ashpas99/Playwrite_Fraework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ashpas99/Playwrite_Fraework/issues"
+  },
+  "homepage": "https://github.com/Ashpas99/Playwrite_Fraework#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+} 
