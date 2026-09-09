@@ -47,7 +47,8 @@ test("Verify Paywright Locators", async ({page})=>{
     const intPrrep : Locator = page.getByRole('menuitem', {name : 'Interview Preparation'})
     await expect(intPrrep).toBeVisible();
 
-    //5. page.getVByLabel() -- used for form elements
+    
+
 
    
     

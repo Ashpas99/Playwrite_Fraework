@@ -6,11 +6,18 @@ import {test, expect, Locator} from "@playwright/test"
 
      await page.waitForLoadState();
 
-   
-
+    await test.step('Verify user is able to enter website', async () => {
+        await page.locator("//input[@type='url' and @name ='url']").fill("3456756");
+    });
+    /*
+     //5. page.getVByLabel() -- used for form elements
+    
     const  labelName = page.getByLabel('Name ').first()
     await labelName.fill("Ashish");
 
+    await page.getByLabel('Email ').first().fill("ash@gmail.com");  
+    
+   
     
 
 
@@ -21,8 +28,8 @@ import {test, expect, Locator} from "@playwright/test"
         await expect(req).toBeVisible();
     });
     await req.fill("ash@gm.com");
+*/
 
-
-    await page.getByLabel('Email ').first().fill("ash@gmail.com");
+    
 
 })
